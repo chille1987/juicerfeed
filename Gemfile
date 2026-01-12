@@ -41,7 +41,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 1.2"
 
 gem "faraday"
-gem "pagy", "~> 43.1"
+gem "pagy", "~> 43.2"
 gem "mission_control-jobs"
 
 group :development, :test do
